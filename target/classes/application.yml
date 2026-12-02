@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/orders?sslmode=disable
+    username: orders
+    password: orders
+  batch:
+    jdbc:
+      initialize-schema: always      # tables BATCH_* (métadonnées Spring Batch)
+    job:
+      name: importOrdersJob          # job lancé au démarrage (paramètres = arguments CLI)
+  sql:
+    init:
+      mode: always                   # exécute schema.sql (tables métier)

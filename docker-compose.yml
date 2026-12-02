@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: dockerproxy.repos.tech.orange/postgres:13.7-alpine
+    container_name: orders-db
+    environment:
+      POSTGRES_DB: orders
+      POSTGRES_USER: orders
+      POSTGRES_PASSWORD: orders
+    ports:
+      - "5434:5432"
